@@ -1,0 +1,74 @@
+# ===== IDE и редакторы =====
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# ===== Секреты и локальные настройки =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# ===== OS / системные файлы =====
+.DS_Store
+Thumbs.db
+
+# ===== Зависимости SPA / Node.js =====
+node_modules/
+.pnp
+.pnp.*
+.npm/
+.yarn/
+.yarn-cache/
+
+# ===== Результаты сборки и кэши =====
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+.cache/
+*.tsbuildinfo
+
+# ===== Backend: Python / JVM артефакты =====
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.egg-info/
+.gradle/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== Тесты и покрытие =====
+coverage/
+coverage.lcov
+.nyc_output/
+
+# ===== Логи и временные файлы =====
+logs/
+*.log
+*.tmp
+*.temp
+*.pid
+*.pid.lock
+
+# ===== Локальные данные СУБД (Docker/Podman volume bind) =====
+/data/
+/mysql-data/
+*.ibd
+*.ibdata*
