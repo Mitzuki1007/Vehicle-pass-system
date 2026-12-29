@@ -49,7 +49,8 @@
 
 ## Команда
 
-- Гладышев Александр (GitHub: [@Mitzuki1007](https://github.com/Mitzuki1007)) — разработка информационной системы (индивидуальная работа).
+- Гладышев Александр (GitHub: [@Mitzuki1007](https://github.com/Mitzuki1007)) — разработка информационной системы.
+- Мехряков Матвей (GitHub: [@jeb86-jpg](https://github.com/jeb86-jpg)) — Team Lead.
 
 ## Статус
 
